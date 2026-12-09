@@ -54,7 +54,7 @@ Configuration, as in the other examples, is by environment:
 
 - `JANZEER_WS_URL`: WebSocket endpoint. Default: `JANZEER_NODE_URL`.
 - `JANZEER_NODE_URL`: node to derive the WebSocket endpoint from.
-  Default: `https://onion.janzeer.org` (the public mainnet node), so a plain
+  Default: `https://explorer.janzeer.org` (the public mainnet node), so a plain
   `python ticker.py` works against mainnet. Point either variable at your own node to use
   that instead, for example `JANZEER_NODE_URL=http://localhost:7019` for a local node.
 

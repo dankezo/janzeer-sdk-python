@@ -24,7 +24,7 @@ from typing import Any, Protocol, cast
 from janzeer import JanzeerRpcWs
 from janzeer.errors import NetworkError
 
-NODE = os.environ.get("JANZEER_NODE_URL", "https://onion.janzeer.org")
+NODE = os.environ.get("JANZEER_NODE_URL", "https://explorer.janzeer.org")
 WS = os.environ.get("JANZEER_WS_URL", NODE)
 RETRY_DELAY = 2.0  # seconds before the first connect retry; doubles up to RETRY_MAX
 RETRY_MAX = 30.0
