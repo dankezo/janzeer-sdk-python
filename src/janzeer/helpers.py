@@ -66,7 +66,8 @@ def wait_for_finality(source: JanzeerClient | RpcMethods, hash: str, *, timeout:
             time.sleep(1.0)
             continue
         if last and last.get("status") == "FINAL":
-            return last
+            final: dict[str, Any] = last  # mypy 2.5 sees the untyped RPC result here as Any
+            return final
     raise FinalityTimeoutError(hash, last)
 
 
@@ -96,7 +97,8 @@ async def await_finality(source: AsyncJanzeerClient | RpcMethods, hash: str, *, 
             await asyncio.sleep(1.0)
             continue
         if last and last.get("status") == "FINAL":
-            return last
+            final: dict[str, Any] = last  # mypy 2.5 sees the untyped RPC result here as Any
+            return final
     raise FinalityTimeoutError(hash, last)
 
 
